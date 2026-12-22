@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>UA Alerts Widget: віджет повітряної тривоги для Android</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Віджет для Android: чи є зараз повітряна тривога у вашій громаді, тривоги за останні 24 години та сповіщення. Відкритий код.">
+<link rel="canonical" href="https://muntian.se/">
+<link rel="alternate" hreflang="uk" href="https://muntian.se/">
+<link rel="alternate" hreflang="en" href="https://muntian.se/en/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="UA Alerts Widget: віджет повітряної тривоги для Android">
+<meta property="og:description" content="Віджет для Android: чи є зараз повітряна тривога у вашій громаді, тривоги за останні 24 години та сповіщення. Відкритий код.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://muntian.se/">
+<meta property="og:image" content="https://muntian.se/img/share-uk.png">
+<meta name="theme-color" content="#a5ddfe" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#012a3e" media="(prefers-color-scheme:dark)">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top">
+  <nav class="in">
+    <span class="me">Дмитро Мунтян</span>
+    <a href="#install">Встановити</a>
+    <a href="en/" lang="en" hreflang="en">English</a>
+  </nav>
+  <div class="in hero">
+    <div class="say">
+      <p class="app"><svg viewBox="0 0 108 108" aria-hidden="true"><circle cx="54" cy="54" r="54" fill="#b3261e"/><g transform="translate(18 16) scale(1.5)"><path fill="#fff" d="M24 5c1.6 0 3 .8 3.8 2.2l16.4 28.6c.8 1.4.8 3.1 0 4.5-.8 1.4-2.3 2.2-3.8 2.2H7.6c-1.5 0-3-.8-3.8-2.2-.8-1.4-.8-3.1 0-4.5L20.2 7.2C21 5.8 22.4 5 24 5z"/><path fill="#b3261e" d="M21.6 16h4.8l-.7 13.5h-3.4zM21.4 35.2a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0-5.2 0"/></g></svg>UA Alerts Widget</p>
+      <h1>Віджет показує, чи є зараз тривога у вашій громаді</h1>
+      <p class="lead">Застосунок UA Alerts Widget («Тривога Віджет») виводить на головний екран телефона стан вашої громади й тривоги за останні 24 години, а про початок і відбій надсилає сповіщення.</p>
+      <div class="go"><a class="btn" href="https://github.com/dyvovyzhno/uaalertwidget/releases/latest">Завантажити для Android</a><a href="https://github.com/dyvovyzhno/uaalertwidget">Код на GitHub</a></div>
+      <p class="small">Android 8.0 або новіший.</p>
+    </div>
+    <div class="phone"><div><div class="screen"><svg viewBox="0 0 380 540" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="k" x2="0" y2="1"><stop offset="0" stop-color="#0c4a68"/><stop offset=".55" stop-color="#4f8fae"/><stop offset="1" stop-color="#f3c6a0"/></linearGradient></defs><path fill="url(#k)" d="M0 0h380v540H0z"/><circle cx="214" cy="440" r="27" fill="#ffe9cf"/><path fill="#5d8ca3" d="M0 452c60-34 120-30 180-8s130 10 200-22v118H0z"/><path fill="#1f5a76" d="M0 480h26v-46h44v46h22v-70h30v70h40v-34h62v34h34v-58h38v58h30v-30h54v90H0z"/><path fill="#ffd98f" d="M34 444h8v7h-8zM52 458h8v7h-8zM99 422h7v7h-7zM109 446h7v7h-7zM176 456h8v7h-8zM204 456h8v7h-8zM266 436h7v7h-7zM280 452h7v7h-7zM340 460h8v7h-8z"/><path fill="#0a3246" d="M0 506c80-26 150-14 220-4s110 6 160-10v48H0z"/></svg>
+      <p class="note">Приклад, а не поточний стан</p>
+      <div class="w wide"><div><span>Харків</span><b>Тривоги немає</b><span>Тихо з 13:29</span><span>Остання тривала 17 хв</span></div><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20"/><path class="t" d="M14 24.5l7 7 13-14"/></svg><span class="day">За 24 год · 11 тривог · 9 год 46 хв</span><div class="bar"><i style="left:0%;width:0.9%"></i><i style="left:2.5%;width:2.6%"></i><i style="left:6.9%;width:9.3%"></i><i style="left:25.4%;width:1.4%"></i><i style="left:35.6%;width:0.9%"></i><i style="left:38.8%;width:2.6%"></i><i style="left:43.9%;width:2.9%"></i><i style="left:50%;width:9.3%"></i><i style="left:62.5%;width:8.7%"></i><i style="left:82.2%;width:0.8%"></i><i style="left:89.2%;width:1.1%"></i></div></div>
+      <div class="pair">
+        <div class="w r sq"><div><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5c1.6 0 3 .8 3.8 2.2l16.4 28.6c.8 1.4.8 3.1 0 4.5-.8 1.4-2.3 2.2-3.8 2.2H7.6c-1.5 0-3-.8-3.8-2.2-.8-1.4-.8-3.1 0-4.5L20.2 7.2C21 5.8 22.4 5 24 5z"/><path class="x" d="M21.6 16h4.8l-.7 13.5h-3.4zM21.4 35.2a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0-5.2 0"/></svg><span>Запоріжжя</span></div><div><b>Повітряна тривога</b><span>Триває з 14:59</span><span>Червоний рівень</span><span>ракети</span></div></div>
+        <div class="w line"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20"/><path class="t" d="M14 24.5l7 7 13-14"/></svg><div><b>Київ</b><span>тихо з 12:42</span></div></div>
+        <div class="w a line"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5c1.6 0 3 .8 3.8 2.2l16.4 28.6c.8 1.4.8 3.1 0 4.5-.8 1.4-2.3 2.2-3.8 2.2H7.6c-1.5 0-3-.8-3.8-2.2-.8-1.4-.8-3.1 0-4.5L20.2 7.2C21 5.8 22.4 5 24 5z"/><path class="x" d="M21.6 16h4.8l-.7 13.5h-3.4zM21.4 35.2a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0-5.2 0"/></svg><div><b>Полтава</b><span>тривога з 15:20</span></div></div>
+      </div>
+    </div></div></div>
+  </div>
+</div>
+<main>
+  <section class="in does">
+    <h2>Що вміє застосунок</h2>
+    <div class="shots">
+      <figure>
+        <picture><source srcset="img/uk-dark-2-app.webp" media="(prefers-color-scheme:dark)"><img src="img/uk-light-2-app.webp" width="640" height="1138" alt="Екран застосунку з картками Харкова, Запоріжжя та Києва" loading="lazy"></picture>
+        <figcaption><h3>Кілька громад на одному екрані</h3><p>Для кожної видно стан зараз і тривоги за останні 24 години, навіть якщо для неї немає віджета.</p></figcaption>
+      </figure>
+      <figure>
+        <picture><source srcset="img/uk-dark-3-picker.webp" media="(prefers-color-scheme:dark)"><img src="img/uk-light-3-picker.webp" width="640" height="1138" alt="Вибір громади в Дніпровському районі" loading="lazy"></picture>
+        <figcaption><h3>Громада, район або вся область</h3><p>Тривога, оголошена для району чи області, враховується і для вашої громади.</p></figcaption>
+      </figure>
+      <figure>
+        <picture><source srcset="img/uk-dark-4-notification.webp" media="(prefers-color-scheme:dark)"><img src="img/uk-light-4-notification.webp" width="640" height="1138" alt="Сповіщення про повітряну тривогу над головним екраном" loading="lazy"></picture>
+        <figcaption><h3>Сповіщення за кілька секунд</h3><p>Про початок, зміну рівня та відбій. Для кожної громади окремо: зі звуком, без звуку або вимкнено.</p></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="colors">
+    <div class="c1"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20"/><path class="t" d="M14 24.5l7 7 13-14"/></svg><h3>Синій: тривоги немає</h3><p>Видно, з якого часу тихо і скільки тривала остання тривога.</p></div>
+    <div class="c2"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5c1.6 0 3 .8 3.8 2.2l16.4 28.6c.8 1.4.8 3.1 0 4.5-.8 1.4-2.3 2.2-3.8 2.2H7.6c-1.5 0-3-.8-3.8-2.2-.8-1.4-.8-3.1 0-4.5L20.2 7.2C21 5.8 22.4 5 24 5z"/><path class="x" d="M21.6 16h4.8l-.7 13.5h-3.4zM21.4 35.2a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0-5.2 0"/></svg><h3>Жовтий: дрони</h3><p>Жовтий рівень повітряної тривоги.</p></div>
+    <div class="c3"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5c1.6 0 3 .8 3.8 2.2l16.4 28.6c.8 1.4.8 3.1 0 4.5-.8 1.4-2.3 2.2-3.8 2.2H7.6c-1.5 0-3-.8-3.8-2.2-.8-1.4-.8-3.1 0-4.5L20.2 7.2C21 5.8 22.4 5 24 5z"/><path class="x" d="M21.6 16h4.8l-.7 13.5h-3.4zM21.4 35.2a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0-5.2 0"/></svg><h3>Червоний: ракети</h3><p>Червоний рівень повітряної тривоги, а також загроза артобстрілу та інші загрози.</p></div>
+  </section>
+  <section class="in get" id="install">
+    <header><h2>Як встановити</h2><p>У Google Play застосунку поки немає, тому його встановлюють із файлу. Про нові версії він повідомляє сам.</p><a class="btn" href="https://github.com/dyvovyzhno/uaalertwidget/releases/latest">Остання версія</a><a href="https://github.com/dyvovyzhno/uaalertwidget#як-перевірити-звідки-файл">Як перевірити, звідки файл</a></header>
+    <ol>
+        <li><p>На телефоні відкрийте <a href="https://github.com/dyvovyzhno/uaalertwidget/releases/latest">останню версію</a> і в розділі Assets натисніть на файл UAAlertsWidget-….apk.</p></li>
+        <li><p>Відкрийте завантажений файл. Якщо Android не дозволяє встановлення з цього джерела, натисніть «Налаштування» і ввімкніть «Дозволити з цього джерела».</p></li>
+        <li><p>Якщо Google Play Захист попереджає про невідомий застосунок, натисніть «Докладніше», потім «Усе одно встановити».</p></li>
+        <li><p>Відкрийте «Тривога Віджет», натисніть «Додати віджет на головний екран» і виберіть свою громаду.</p></li>
+    </ol>
+  </section>
+</main>
+<div class="deep">
+  <section class="in mind">
+    <div><h2>Віджет доповнює офіційне оповіщення, а не замінює його</h2><p>Телефон може бути без зв’язку, а Android може затримати оновлення. Якщо чуєте сирену, прямуйте в укриття, навіть коли віджет ще синій.</p></div>
+    <div><h3>Звідки дані</h3><p>Дані надає Ukraine Alarm («Повітряна тривога»), застосунок читає їх через дзеркало <a href="https://siren.pp.ua">siren.pp.ua</a>. Це незалежний проєкт з відкритим кодом, а не офіційний застосунок.</p></div>
+  </section>
+  <footer class="in"><b>Дмитро Мунтян</b><a href="https://github.com/dyvovyzhno">GitHub</a><a href="https://github.com/dyvovyzhno/uaalertwidget/blob/main/LICENSE">Ліцензія MIT</a></footer>
+</div>
+</body>
+</html>

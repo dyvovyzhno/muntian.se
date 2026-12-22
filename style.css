@@ -1,0 +1,133 @@
+@font-face{font-family:"Inter Display";src:url(fonts/display-800.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/text-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/text-600.woff2) format("woff2");font-weight:600;font-display:swap}
+
+/* The colors are the widget's own: Palette.java in the app. */
+:root{
+  color-scheme:light dark;
+  --page:#fff; --ink:#012333; --soft:#3b5a69; --line:#c9d9e2;
+  --sky:#a5ddfe; --sky-ink:#012333; --sky-soft:#204e66; --sky-mark:#024e6e; --sky-on:#fff; --sky-track:#83b6d3;
+  --red:#ffd7d1; --red-ink:#3a0603; --red-soft:#6e2a23; --red-mark:#b3261e; --red-on:#fff;
+  --amber:#ffe18a; --amber-ink:#2b2000; --amber-soft:#5c4a00; --amber-mark:#6b4e00; --amber-on:#fff;
+  --deep:#012a3e; --deep-ink:#e5f4fe; --deep-soft:#a5c0cf; --link:#024e6e;
+}
+@media (prefers-color-scheme:dark){:root{
+  --page:#0b1216; --ink:#e5f4fe; --soft:#a5c0cf; --line:#2b3f4a;
+  --sky:#012a3e; --sky-ink:#e5f4fe; --sky-soft:#a5c0cf; --sky-mark:#85d2fe; --sky-on:#012a3e; --sky-track:#3a5d6e;
+  --red:#4d0f0b; --red-ink:#ffedea; --red-soft:#f2bdb5; --red-mark:#ff8a7e; --red-on:#4d0f0b;
+  --amber:#3d2e00; --amber-ink:#fff3cc; --amber-soft:#e8d18f; --amber-mark:#ffc933; --amber-on:#3d2e00;
+  --deep:#011c2a; --link:#85d2fe;
+}}
+
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:1.0625rem/1.55 Inter,system-ui,Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Display",Inter,system-ui,Roboto,sans-serif;font-weight:800;line-height:1.06;letter-spacing:-.022em;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.15rem,1.3rem + 3.4vw,3.5rem)}
+h2{font-size:clamp(1.75rem,1.3rem + 1.8vw,2.6rem)}
+h3{font-size:1.375rem;line-height:1.15;letter-spacing:-.015em}
+p{margin:0;text-wrap:pretty}
+a{color:var(--link);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:6px}
+img,svg{display:block;max-width:100%}
+.in{width:min(100% - 2*clamp(20px,5vw,64px),1160px);margin-inline:auto}
+
+/* Top: the site's name, the app, a phone */
+.top{background:var(--sky);color:var(--sky-ink);--link:var(--sky-mark)}
+nav{display:flex;align-items:center;gap:4px 24px;padding-block:14px}
+nav a{color:inherit;text-decoration:none;display:flex;align-items:center;min-height:44px}
+nav a:hover{text-decoration:underline}
+nav .me{font-weight:600;margin-right:auto}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:start}
+.say{padding-block:clamp(28px,6vw,88px) clamp(36px,6vw,96px);display:grid;gap:22px;justify-items:start}
+.app{display:flex;align-items:center;gap:12px;font-weight:600}
+.app svg{width:44px;height:44px;border-radius:50%}
+.say .lead{font-size:clamp(1.0625rem,1rem + .4vw,1.25rem);color:var(--sky-soft);max-width:34em}
+.go{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+.btn{background:var(--sky-mark);color:var(--sky-on);font-weight:600;text-decoration:none;padding:14px 26px;border-radius:999px;min-height:52px;display:flex;align-items:center}
+.btn:hover{background:var(--sky-ink);color:var(--sky)}
+.small{font-size:.9375rem;color:var(--sky-soft)}
+
+.phone{align-self:end;margin:clamp(12px,4vw,48px) 0 0;justify-self:center;width:min(100%,400px);height:clamp(400px,46vw,540px);overflow:hidden}
+.phone>div{position:relative;background:#04141d;border-radius:46px 46px 0 0;padding:11px 11px 0;height:100%}
+.screen{position:relative;height:100%;border-radius:36px 36px 0 0;overflow:hidden;padding:16px 14px;font-family:Roboto,Inter,system-ui,sans-serif;line-height:1.3;isolation:isolate}
+.screen>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1;max-width:none}
+.note{color:#fff;font-size:.8125rem;text-align:center;margin-bottom:12px}
+.w{border-radius:24px;padding:16px 18px;background:var(--sky);color:var(--sky-ink);--s:var(--sky-soft);--m:var(--sky-mark);--o:var(--sky-on)}
+.w.r{background:var(--red);color:var(--red-ink);--s:var(--red-soft);--m:var(--red-mark);--o:var(--red-on)}
+.w.a{background:var(--amber);color:var(--amber-ink);--s:var(--amber-soft);--m:var(--amber-mark);--o:var(--amber-on)}
+.w b{display:block;font-weight:600;line-height:1.2}
+.w span{display:block;font-size:.8125rem;color:var(--s)}
+.mark{fill:var(--m);flex:none}.mark .x{fill:var(--o)}.mark .t{fill:none;stroke:var(--o);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.wide{display:grid;grid-template-columns:minmax(0,1fr) 54px;align-items:center;gap:2px 10px}
+.wide b{font-size:1.5rem;margin-top:4px}
+.wide .mark{width:54px;height:54px}
+.wide .day{grid-column:1/-1;margin-top:10px}
+.bar{grid-column:1/-1;height:12px;border-radius:6px;overflow:hidden;background:var(--sky-track);position:relative;margin-top:4px}
+.bar i{position:absolute;top:0;bottom:0;background:var(--sky-mark)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.sq{grid-row:span 2;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+.sq>div:first-child{display:flex;align-items:center;gap:8px}
+.sq .mark{width:36px;height:36px}
+.sq b{font-size:1.0625rem}
+.line{display:flex;align-items:center;gap:10px;padding:14px}
+.line .mark{width:30px;height:30px}
+
+/* What it does */
+.does{padding-block:clamp(56px,8vw,112px)}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:clamp(28px,4vw,56px)}
+figure{margin:0;display:grid;gap:20px;align-content:start}
+figure img{width:100%;height:auto;aspect-ratio:1/1.18;object-fit:cover;object-position:top;border-radius:22px;border:1px solid var(--line)}
+figcaption{display:grid;gap:8px}
+figcaption p{color:var(--soft)}
+
+/* Three colors, edge to edge */
+.colors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.colors>div{padding:clamp(32px,4.5vw,64px) clamp(20px,3.4vw,48px);display:grid;gap:12px;align-content:start}
+.colors .mark{width:64px;height:64px;margin-bottom:10px}
+.c1{background:var(--sky);color:var(--sky-ink);--m:var(--sky-mark);--o:var(--sky-on)}
+.c2{background:var(--amber);color:var(--amber-ink);--m:var(--amber-mark);--o:var(--amber-on)}
+.c3{background:var(--red);color:var(--red-ink);--m:var(--red-mark);--o:var(--red-on)}
+
+/* Install */
+.get{padding-block:clamp(56px,8vw,112px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:32px clamp(32px,6vw,96px);align-items:start}
+.get header{display:grid;gap:18px;justify-items:start}
+.get header p{color:var(--soft)}
+ol{list-style:none;margin:0;padding:0;counter-reset:n}
+ol li{counter-increment:n;display:grid;grid-template-columns:clamp(44px,6vw,72px) minmax(0,1fr);padding-block:20px;border-top:1px solid var(--line)}
+ol li:first-child{border-top:0;padding-top:0}
+ol li::before{content:counter(n);font:800 clamp(2rem,4vw,2.75rem)/1 "Inter Display",Inter,sans-serif;color:var(--link)}
+
+/* What to keep in mind, and the foot of the page */
+.deep{background:var(--deep);color:var(--deep-ink);--link:#85d2fe}
+.mind{padding-block:clamp(48px,7vw,96px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px clamp(32px,6vw,96px)}
+.mind>div{display:grid;gap:16px;align-content:start}
+.mind p{color:var(--deep-soft)}
+footer{border-top:1px solid #2b4d5e;padding-block:22px 34px;display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;color:var(--deep-soft)}
+footer b{font-weight:600;color:var(--deep-ink);margin-right:auto}
+footer a{min-height:44px;display:flex;align-items:center}
+
+@media (max-width:820px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:0}
+  .say{padding-block:28px 12px;gap:18px}
+  .phone{height:500px;margin-top:20px}
+  .shots{grid-template-columns:none;gap:40px}
+  figure{grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:center;gap:24px}
+  .get,.mind{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  nav{gap:4px 18px}
+  .colors{grid-template-columns:minmax(0,1fr)}
+  .colors>div{grid-template-columns:56px minmax(0,1fr);gap:4px 18px;padding-block:26px}
+  .colors .mark{width:52px;height:52px;margin:0;grid-row:span 2}
+}
+@media (max-width:520px){
+  .screen{padding-inline:10px}
+  .sq{padding-inline:14px}
+  .line{padding:12px 8px 12px 10px;gap:7px}
+  .line .mark{width:27px;height:27px}
+  figure{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:380px){
+  nav{gap:4px 14px;font-size:.9375rem}
+}
